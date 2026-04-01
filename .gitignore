@@ -1,0 +1,23 @@
+# .gitignore
+# Ignore system-specific and environment-specific files
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Agent Metadata
+.gemini/
+.antigravity/
+
+# OS/System files
+.env
+.idea/
+.vscode/
+*.log
