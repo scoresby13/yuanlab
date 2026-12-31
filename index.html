@@ -3,434 +3,690 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YuanLab - Scan & Pay in China with Confidence</title>
-  <meta name="description" content="Test your Alipay and WeChat Pay before traveling to China. Verify your payment setup works for street vendors, malls, hotels, and more with a simple ¥1 test payment.">
-  <meta name="keywords" content="Alipay test, WeChat Pay test, China travel, Chinese payment, QR code payment, travel preparation">
-  <meta property="og:title" content="YuanLab - Verify Your Alipay & WeChat Pay">
-  <meta property="og:description" content="Test your Alipay and WeChat Pay before traveling to China. Essential preparation for visiting Beijing, Shanghai, Guangzhou, Shenzhen and more with YuanLab.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a1628">
+  <title>YuanLab — Test Alipay &amp; WeChat Pay Before Visiting China</title>
+  <meta name="description" content="Test your Alipay and WeChat Pay before traveling to China. Verify personal and business QR code payments with ¥1, check the ¥200 foreign card fee rule, and prepare with essential China travel apps.">
+  <meta name="keywords" content="Alipay test, WeChat Pay test, China travel payment, Chinese QR code test, Alipay foreign card 3% fee, China travel preparation, YuanLab">
+  <meta property="og:title" content="YuanLab — Test Your China Payment Apps Before You Fly">
+  <meta property="og:description" content="Verify your Alipay (Personal &amp; Business) and WeChat Pay setup with a ¥1 test scan, calculate foreign card fees, and follow our pre-trip readiness checklist.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://scoresby13.github.io/yuanlab/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="YuanLab — Scan &amp; Pay in China with Confidence">
+  <meta name="twitter:description" content="Test Alipay &amp; WeChat Pay QR codes with ¥1 before landing in China.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300d4aa'/%3E%3Cstop offset='1' stop-color='%234a9eff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='34' fill='%230a1628'%3E%C2%A5%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does my foreign card work on Alipay Business QR codes but fail on Personal QR codes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Registered merchant (Business) QR codes accept international Visa and Mastercard cards linked to Alipay and WeChat Pay. Personal transfer QR codes often restrict foreign credit cards or enforce stricter limits, so testing both before traveling helps you prepare a backup."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do Alipay and WeChat Pay charge a fee for international cards?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Single transactions of ¥200 CNY or less are fee-free on both Alipay and WeChat Pay for linked international cards. Transactions above ¥200 incur a 3% international card fee."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
   <!-- Animated Background -->
-  <div class="bg-gradient"></div>
+  <div class="bg-gradient" aria-hidden="true"></div>
 
   <!-- Navigation -->
-  <nav class="nav" id="navbar">
+  <nav class="nav" id="navbar" aria-label="Primary navigation">
     <div class="container">
-      <a href="#" class="nav-brand">
-        <div class="logo-icon">💳</div>
+      <a href="#hero" class="nav-brand">
+        <div class="logo-icon" aria-hidden="true">¥</div>
         YuanLab
       </a>
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav-links">
         <li><a href="#test">Test Payments</a></li>
+        <li><a href="#tools">Fee Calc &amp; Checklist</a></li>
         <li><a href="#apps">Travel Apps</a></li>
         <li><a href="#tips">Tips</a></li>
         <li><a href="#community">Community</a></li>
       </ul>
-      <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</button>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <div class="container">
-      <div class="hero-badge">
-        <span class="pulse-dot"></span>
-        Live QR Codes — Updated Daily
-      </div>
-      <h1>Test Your China Payment Apps<br>Before You Travel</h1>
-      <p>In China, QR codes are everywhere — from street vendors to shopping malls. Don't arrive and discover your Alipay or WeChat Pay doesn't work. Test it now with a simple ¥1 payment.</p>
-      
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-number" data-count="42850">0+</span>
-          <span class="stat-label">Travelers Helped</span>
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          QR Codes Verified — Dec 2026
         </div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="3">0</span>
-          <span class="stat-label">Test Scenarios</span>
+        <h1>Test Your China Payment Apps<br>Before You Travel</h1>
+        <p>In China, QR codes are everywhere — from street vendors to shopping malls. Don't land and discover your Alipay or WeChat Pay fails at checkout. Verify both personal and business scans right now with a ¥1 test.</p>
+
+        <div class="hero-actions">
+          <a href="#test" class="hero-cta primary">Test QR Codes Now</a>
+          <a href="#tools" class="hero-cta secondary">Fee Calculator &amp; Checklist</a>
         </div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="98">0</span>
-          <span class="stat-label">% Success Rate</span>
-        </div>
-      </div>
 
-      <div class="hero-flags">
-        🇰🇷 🇯🇵 🇸🇬 🇲🇾 🇻🇳 🇹🇭 🇷🇺 🇺🇸 🇦🇺 🇩🇪 🇫🇷 🇬🇧
-      </div>
-    </div>
-  </section>
-
-  <!-- Test Cards Section -->
-  <section class="test-section" id="test">
-    <div class="container">
-      <div class="section-header fade-in">
-        <h2>Test All Payment Scenarios</h2>
-        <p>China has two types of QR codes — individual and business. Test both to make sure you're fully prepared.</p>
-      </div>
-
-      <div class="test-grid">
-
-        <!-- Card 1: Alipay Individual -->
-        <div class="test-card alipay fade-in" id="card-alipay-individual">
-          <div class="card-header">
-            <div class="card-icon alipay">A</div>
-            <div>
-              <div class="card-title">Alipay</div>
-              <div class="card-type">Personal QR Code</div>
-            </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-count="42850" data-suffix="+">42,850+</span>
+            <span class="stat-label">Travelers Helped</span>
           </div>
-          <p class="card-desc">Test for street vendors, small shops, taxi drivers, and individual transfers.</p>
-          
-          <button class="reveal-btn" onclick="toggleQR('card-alipay-individual')">
-            <span class="icon">🔍</span> Click to Reveal QR Code
-          </button>
+          <div class="stat-item">
+            <span class="stat-number" data-count="3" data-suffix="">3</span>
+            <span class="stat-label">Test Scenarios</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="98" data-suffix="%">98%</span>
+            <span class="stat-label">Success Rate</span>
+          </div>
+        </div>
 
-          <div class="qr-section">
-            <div class="qr-code-wrapper">
-              <img src="assets/alipay_personal.jpg" alt="Alipay Personal QR Code" style="width: 200px; height: auto; border-radius: 8px;">
-            </div>
-            <div class="qr-amount">💰 Test Amount: ¥1 CNY (~$0.14 USD)</div>
-            
-            <div class="instructions">
-              <h4>📋 How to Test</h4>
-              <ol>
-                <li>Open your <strong>Alipay</strong> app</li>
-                <li>Tap the <strong>"Scan"</strong> icon at the top</li>
-                <li>Scan this QR code</li>
-                <li>Confirm payment of <strong>¥1</strong></li>
-                <li>If you see <strong>"Payment Successful"</strong> — you're all set! ✅</li>
-              </ol>
-            </div>
+        <!-- Cross-platform SVG flags (renders crisp national flags on Windows, macOS, iOS, Android) -->
+        <div class="hero-flags" aria-label="Used by travelers from Korea, Japan, Singapore, Malaysia, Vietnam, Thailand, Russia, United States, Australia, Germany, France, and the United Kingdom">
+          <span class="flag-chip" title="South Korea">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><rect width="28" height="20" rx="3" fill="#fff"/><circle cx="14" cy="10" r="4.5" fill="#cd2e3a"/><path d="M9.5 10a4.5 4.5 0 0 0 9 0 2.25 2.25 0 0 1-4.5 0 2.25 2.25 0 0 0-4.5 0z" fill="#0047a0"/><g stroke="#111" stroke-width="1.1"><line x1="5" y1="5" x2="7.8" y2="3.2"/><line x1="20.2" y1="3.2" x2="23" y2="5"/><line x1="5" y1="15" x2="7.8" y2="16.8"/><line x1="20.2" y1="16.8" x2="23" y2="15"/></g></svg>
+          </span>
+          <span class="flag-chip" title="Japan">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><rect width="28" height="20" rx="3" fill="#fff"/><circle cx="14" cy="10" r="5.2" fill="#bc002d"/></svg>
+          </span>
+          <span class="flag-chip" title="Singapore">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-sg"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-sg)"><rect width="28" height="10" fill="#ef3340"/><rect y="10" width="28" height="10" fill="#fff"/><circle cx="8" cy="5.2" r="3.2" fill="#fff"/><circle cx="9.2" cy="5.2" r="2.7" fill="#ef3340"/><circle cx="11.2" cy="4.2" r="0.7" fill="#fff"/><circle cx="12.5" cy="5.4" r="0.7" fill="#fff"/><circle cx="10.2" cy="6.4" r="0.7" fill="#fff"/></g></svg>
+          </span>
+          <span class="flag-chip" title="Malaysia">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-my"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-my)"><rect width="28" height="20" fill="#fff"/><path d="M0 0h28v2H0zm0 4h28v2H0zm0 4h28v2H0zm0 4h28v2H0zm0 4h28v2H0z" fill="#cc0001"/><rect width="14" height="10" fill="#010066"/><circle cx="5.8" cy="5" r="2.8" fill="#fc0"/><circle cx="6.8" cy="5" r="2.3" fill="#010066"/><circle cx="9.8" cy="5" r="1.4" fill="#fc0"/></g></svg>
+          </span>
+          <span class="flag-chip" title="Vietnam">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><rect width="28" height="20" rx="3" fill="#da251d"/><polygon points="14,4.2 15.6,8.8 20.5,8.8 16.5,11.6 18,16.2 14,13.4 10,16.2 11.5,11.6 7.5,8.8 12.4,8.8" fill="#ff0"/></svg>
+          </span>
+          <span class="flag-chip" title="Thailand">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-th"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-th)"><rect width="28" height="20" fill="#a51931"/><rect y="3.3" width="28" height="13.4" fill="#f4f5f8"/><rect y="6.6" width="28" height="6.8" fill="#2d2a4a"/></g></svg>
+          </span>
+          <span class="flag-chip" title="Russia">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-ru"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-ru)"><rect width="28" height="6.7" fill="#fff"/><rect y="6.7" width="28" height="6.7" fill="#0039a6"/><rect y="13.3" width="28" height="6.7" fill="#d52b1e"/></g></svg>
+          </span>
+          <span class="flag-chip" title="United States">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-us"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-us)"><rect width="28" height="20" fill="#fff"/><path d="M0 0h28v2H0zm0 4h28v2H0zm0 4h28v2H0zm0 4h28v2H0zm0 4h28v2H0z" fill="#b22234"/><rect width="12.5" height="10.5" fill="#3c3b6e"/><g fill="#fff"><circle cx="3" cy="2.6" r=".8"/><circle cx="6.2" cy="2.6" r=".8"/><circle cx="9.4" cy="2.6" r=".8"/><circle cx="4.6" cy="5.2" r=".8"/><circle cx="7.8" cy="5.2" r=".8"/><circle cx="3" cy="7.8" r=".8"/><circle cx="6.2" cy="7.8" r=".8"/><circle cx="9.4" cy="7.8" r=".8"/></g></g></svg>
+          </span>
+          <span class="flag-chip" title="Australia">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-au"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-au)"><rect width="28" height="20" fill="#00008b"/><rect width="13" height="9.5" fill="#012169"/><path d="M0 0l13 9.5M13 0L0 9.5" stroke="#fff" stroke-width="1.6"/><path d="M0 0l13 9.5M13 0L0 9.5" stroke="#c8102e" stroke-width=".7"/><path d="M6.5 0v9.5M0 4.75h13" stroke="#fff" stroke-width="2.4"/><path d="M6.5 0v9.5M0 4.75h13" stroke="#c8102e" stroke-width="1.3"/><circle cx="6.5" cy="14.8" r="1.7" fill="#fff"/><circle cx="21" cy="5.5" r="1.1" fill="#fff"/><circle cx="24" cy="9" r="1" fill="#fff"/><circle cx="18.5" cy="10" r="1" fill="#fff"/><circle cx="21" cy="15.5" r="1.2" fill="#fff"/></g></svg>
+          </span>
+          <span class="flag-chip" title="Germany">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-de"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-de)"><rect width="28" height="6.7" fill="#000"/><rect y="6.7" width="28" height="6.7" fill="#dd0000"/><rect y="13.3" width="28" height="6.7" fill="#ffce00"/></g></svg>
+          </span>
+          <span class="flag-chip" title="France">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-fr"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-fr)"><rect width="9.3" height="20" fill="#002395"/><rect x="9.3" width="9.4" height="20" fill="#fff"/><rect x="18.7" width="9.3" height="20" fill="#ed2939"/></g></svg>
+          </span>
+          <span class="flag-chip" title="United Kingdom">
+            <svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><clipPath id="fl-gb"><rect width="28" height="20" rx="3"/></clipPath><g clip-path="url(#fl-gb)"><rect width="28" height="20" fill="#012169"/><path d="M0 0l28 20M28 0L0 20" stroke="#fff" stroke-width="3.6"/><path d="M0 0l28 20M28 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M14 0v20M0 10h28" stroke="#fff" stroke-width="5.2"/><path d="M14 0v20M0 10h28" stroke="#c8102e" stroke-width="2.8"/></g></svg>
+          </span>
+        </div>
+      </div>
+    </section>
 
-            <div class="accordion">
-              <div class="accordion-item">
-                <button class="accordion-btn" onclick="toggleAccordion(this)">
-                  ✅ What success means
-                  <span class="chevron">▼</span>
-                </button>
-                <div class="accordion-content">
-                  <div class="accordion-inner">
-                    <p class="success-msg">🎉 Congratulations!</p>
-                    <p>You can pay in <strong>all scenarios</strong> in China, including street vendors, small restaurants, B&Bs, taxi drivers, and all other local merchants. You're fully prepared!</p>
-                  </div>
-                </div>
+    <!-- Test Cards Section -->
+    <section class="test-section" id="test">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2>Test All Payment Scenarios</h2>
+          <p>China has two types of QR codes — <strong>personal</strong> and <strong>business</strong>. Foreign cards often behave differently on each, so test both before you fly.</p>
+        </div>
+
+        <div class="mobile-scan-banner fade-in">
+          <span class="banner-icon" aria-hidden="true">📱</span>
+          <div>
+            <strong>Visiting on your phone?</strong> You don't need a second device — reveal any QR code below, tap <strong>Save QR</strong>, then open Alipay or WeChat → <strong>Scan</strong> → <strong>Album</strong> and pick the saved image.
+          </div>
+        </div>
+
+        <div class="test-grid">
+
+          <!-- Card 1: Alipay Individual -->
+          <article class="test-card alipay fade-in" id="card-alipay-individual">
+            <div class="card-header">
+              <div class="card-icon alipay" aria-hidden="true">A</div>
+              <div>
+                <h3 class="card-title">Alipay</h3>
+                <div class="card-type">Personal QR Code</div>
               </div>
-              <div class="accordion-item">
-                <button class="accordion-btn" onclick="toggleAccordion(this)">
-                  ❌ Possible reasons for failure
-                  <span class="chevron">▼</span>
+              <span class="card-pill personal">Street &amp; Local</span>
+            </div>
+            <p class="card-desc">Test for street vendors, small family shops, taxi drivers, and individual transfers.</p>
+
+            <button type="button" class="reveal-btn" data-toggle-qr="card-alipay-individual" aria-expanded="false">
+              <span class="icon" aria-hidden="true">🔍</span> Click to Reveal QR Code
+            </button>
+
+            <div class="qr-section" hidden>
+              <div class="qr-code-wrapper">
+                <img src="assets/alipay_personal.jpg" alt="Alipay Personal Payment QR Code" width="210" height="210" loading="lazy">
+              </div>
+
+              <div class="qr-actions">
+                <button type="button" class="qr-action-btn" data-zoom-qr="assets/alipay_personal.jpg" data-zoom-title="Alipay — Personal QR Code" data-zoom-subtitle="Scan with Alipay app • Test amount: ¥1 CNY (~$0.14 USD)">
+                  <span aria-hidden="true">⛶</span> Fullscreen
                 </button>
-                <div class="accordion-content">
-                  <div class="accordion-inner">
-                    <p>Personal QR codes typically <strong>don't accept international credit cards</strong> directly, even if linked to Alipay.</p>
-                    <p><strong>Solutions:</strong></p>
+                <a href="assets/alipay_personal.jpg" download="yuanlab-alipay-personal.jpg" class="qr-action-btn">
+                  <span aria-hidden="true">⬇</span> Save QR
+                </a>
+              </div>
+
+              <div class="qr-amount">💰 Suggested Test: ¥1 CNY (~$0.14 USD)</div>
+
+              <div class="instructions">
+                <h4>How to Test</h4>
+                <ol>
+                  <li>Open your <strong>Alipay</strong> app and tap <strong>Scan</strong></li>
+                  <li>Scan this code (or tap <strong>Album</strong> if you saved it on mobile)</li>
+                  <li>Enter <strong>¥1</strong> and confirm payment</li>
+                  <li>See <strong>"Payment Successful"</strong>? You're ready!</li>
+                </ol>
+              </div>
+
+              <div class="accordion">
+                <details>
+                  <summary>✅ What success means</summary>
+                  <div class="details-body">
+                    <p class="success-msg">Congratulations!</p>
+                    <p>You can pay in <strong>almost every scenario</strong> in China — including street stalls, small restaurants, local taxis, and individual sellers.</p>
+                  </div>
+                </details>
+                <details>
+                  <summary>❌ Possible reasons for failure</summary>
+                  <div class="details-body">
+                    <p>Personal QR codes have stricter rules for <strong>international credit cards</strong> than registered merchant codes.</p>
                     <ul>
-                      <li><strong>Top up Alipay Balance</strong> using a TourPass or similar service</li>
-                      <li><strong>Link a debit card</strong> from your home country (sometimes works for small amounts)</li>
-                      <li><strong>Carry some cash</strong> as a backup for these small vendors</li>
+                      <li>Test the <strong>Alipay Business QR</strong> next — most shops, malls, and restaurants use business codes</li>
+                      <li>Try linking a <strong>foreign debit card</strong> as a backup payment method</li>
+                      <li>Carry <strong>¥200–¥500 in cash</strong> as emergency backup for tiny stalls</li>
                     </ul>
                   </div>
-                </div>
+                </details>
               </div>
             </div>
-          </div>
-        </div>
+          </article>
 
-        <!-- Card 2: Alipay Business -->
-        <div class="test-card alipay fade-in" id="card-alipay-business">
-          <div class="card-header">
-            <div class="card-icon alipay">A</div>
-            <div>
-              <div class="card-title">Alipay</div>
-              <div class="card-type">Business QR Code</div>
+          <!-- Card 2: Alipay Business -->
+          <article class="test-card alipay fade-in" id="card-alipay-business">
+            <div class="card-header">
+              <div class="card-icon alipay" aria-hidden="true">A</div>
+              <div>
+                <h3 class="card-title">Alipay</h3>
+                <div class="card-type">Business QR Code</div>
+              </div>
+              <span class="card-pill business">Card Friendly</span>
             </div>
-          </div>
-          <p class="card-desc">Test for malls, chain hotels, large restaurants, and formal registrations.</p>
-          
-          <button class="reveal-btn" onclick="toggleQR('card-alipay-business')">
-            <span class="icon">🔍</span> Click to Reveal QR Code
-          </button>
+            <p class="card-desc">Test for malls, hotels, chain restaurants, convenience stores, and registered merchants.</p>
 
-          <div class="qr-section">
-            <div class="qr-code-wrapper">
-              <img src="assets/alipay_business.jpg" alt="Alipay Business QR Code" style="width: 200px; height: auto; border-radius: 8px;">
-            </div>
-            <div class="qr-amount">💰 Test Amount: ¥1 CNY (~$0.14 USD)</div>
+            <button type="button" class="reveal-btn" data-toggle-qr="card-alipay-business" aria-expanded="false">
+              <span class="icon" aria-hidden="true">🔍</span> Click to Reveal QR Code
+            </button>
 
-            <div class="instructions">
-              <h4>📋 How to Test</h4>
-              <ol>
-                <li>Open your <strong>Alipay</strong> app</li>
-                <li>Tap the <strong>"Scan"</strong> icon at the top</li>
-                <li>Scan this QR code</li>
-                <li>Confirm payment of <strong>¥1</strong></li>
-                <li>If you see <strong>"Payment Successful"</strong> — you're all set! ✅</li>
-              </ol>
-            </div>
+            <div class="qr-section" hidden>
+              <div class="qr-code-wrapper">
+                <img src="assets/alipay_business.jpg" alt="Alipay Business Payment QR Code" width="210" height="210" loading="lazy">
+              </div>
 
-            <div class="accordion">
-              <div class="accordion-item">
-                <button class="accordion-btn" onclick="toggleAccordion(this)">
-                  ✅ What success means
-                  <span class="chevron">▼</span>
+              <div class="qr-actions">
+                <button type="button" class="qr-action-btn" data-zoom-qr="assets/alipay_business.jpg" data-zoom-title="Alipay — Business QR Code" data-zoom-subtitle="Scan with Alipay app • Accepts international Visa &amp; Mastercard">
+                  <span aria-hidden="true">⛶</span> Fullscreen
                 </button>
-                <div class="accordion-content">
-                  <div class="accordion-inner">
-                    <p class="success-msg">🎉 Great news!</p>
-                    <p>You can pay at formal establishments: <strong>shopping malls, hotels, and registered businesses</strong>. These almost always accept international credit cards linked to Alipay.</p>
+                <a href="assets/alipay_business.jpg" download="yuanlab-alipay-business.jpg" class="qr-action-btn">
+                  <span aria-hidden="true">⬇</span> Save QR
+                </a>
+              </div>
+
+              <div class="qr-amount">💰 Suggested Test: ¥1 CNY (~$0.14 USD)</div>
+
+              <div class="instructions">
+                <h4>How to Test</h4>
+                <ol>
+                  <li>Open your <strong>Alipay</strong> app and tap <strong>Scan</strong></li>
+                  <li>Scan this code (or tap <strong>Album</strong> if you saved it on mobile)</li>
+                  <li>Enter <strong>¥1</strong> and confirm with your linked card</li>
+                  <li>See <strong>"Payment Successful"</strong>? Your card works!</li>
+                </ol>
+              </div>
+
+              <div class="accordion">
+                <details>
+                  <summary>✅ What success means</summary>
+                  <div class="details-body">
+                    <p class="success-msg">Great news!</p>
+                    <p>Your linked international card works at <strong>malls, hotels, metro gates, chain stores, and registered businesses</strong> across China. Transactions ≤ ¥200 are fee-free.</p>
                   </div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <button class="accordion-btn" onclick="toggleAccordion(this)">
-                  ❌ Possible reasons for failure
-                  <span class="chevron">▼</span>
-                </button>
-                <div class="accordion-content">
-                  <div class="accordion-inner">
-                    <p>If this fails:</p>
+                </details>
+                <details>
+                  <summary>❌ Possible reasons for failure</summary>
+                  <div class="details-body">
+                    <p>If even the Business QR fails:</p>
                     <ul>
-                      <li>Ensure your card has <strong>international payments enabled</strong></li>
-                      <li>Your bank may have <strong>blocked the transaction</strong> for security</li>
-                      <li>Try <strong>re-entering your card information</strong> in Alipay</li>
+                      <li>Complete <strong>passport real-name verification</strong> in Alipay Account Settings</li>
+                      <li>Check your bank app — banks often block your first Chinese transaction until you approve <strong>3DS / fraud alert</strong></li>
+                      <li>Ensure <strong>international / online payments</strong> are enabled on your card</li>
                     </ul>
                   </div>
-                </div>
+                </details>
               </div>
             </div>
-          </div>
-        </div>
+          </article>
 
-        <!-- Card 3: WeChat Code -->
-        <div class="test-card wechat fade-in" id="card-wechat">
-          <div class="card-header">
-            <div class="card-icon wechat">W</div>
-            <div>
-              <div class="card-title">WeChat Pay</div>
-              <div class="card-type">Payment QR Code</div>
+          <!-- Card 3: WeChat Pay -->
+          <article class="test-card wechat fade-in" id="card-wechat">
+            <div class="card-header">
+              <div class="card-icon wechat" aria-hidden="true">W</div>
+              <div>
+                <h3 class="card-title">WeChat Pay</h3>
+                <div class="card-type">Payment QR Code</div>
+              </div>
+              <span class="card-pill wechat">Essential Backup</span>
             </div>
-          </div>
-          <p class="card-desc">Test for personal scans, street vendors, and small shops using WeChat Pay.</p>
-          
-          <button class="reveal-btn" onclick="toggleQR('card-wechat')">
-            <span class="icon">🔍</span> Click to Reveal QR Code
-          </button>
+            <p class="card-desc">Test for personal scans, street vendors, and small shops using WeChat Pay.</p>
 
-          <div class="qr-section">
-            <div class="qr-code-wrapper">
-              <img src="assets/wechat_personal.jpg" alt="WeChat Pay QR Code" style="width: 200px; height: auto; border-radius: 8px;">
-            </div>
-            <div class="qr-amount">💰 Test Amount: ¥1 CNY (~$0.14 USD)</div>
+            <button type="button" class="reveal-btn" data-toggle-qr="card-wechat" aria-expanded="false">
+              <span class="icon" aria-hidden="true">🔍</span> Click to Reveal QR Code
+            </button>
 
-            <div class="instructions">
-              <h4>📋 How to Test</h4>
-              <ol>
-                <li>Open your <strong>WeChat</strong> app</li>
-                <li>Tap the <strong>"+"</strong> icon and select <strong>"Scan"</strong></li>
-                <li>Scan this QR code</li>
-                <li>Confirm payment of <strong>¥1</strong></li>
-                <li>If you see <strong>"Payment Successful"</strong> — you're all set! ✅</li>
-              </ol>
-            </div>
+            <div class="qr-section" hidden>
+              <div class="qr-code-wrapper">
+                <img src="assets/wechat_personal.jpg" alt="WeChat Pay QR Code" width="210" height="210" loading="lazy">
+              </div>
 
-            <div class="accordion">
-              <div class="accordion-item">
-                <button class="accordion-btn" onclick="toggleAccordion(this)">
-                  ✅ What success means
-                  <span class="chevron">▼</span>
+              <div class="qr-actions">
+                <button type="button" class="qr-action-btn" data-zoom-qr="assets/wechat_personal.jpg" data-zoom-title="WeChat Pay — Payment QR Code" data-zoom-subtitle="Scan with WeChat (+) → Scan • Test amount: ¥1 CNY">
+                  <span aria-hidden="true">⛶</span> Fullscreen
                 </button>
-                <div class="accordion-content">
-                  <div class="accordion-inner">
-                    <p class="success-msg">🎉 Congratulations!</p>
-                    <p>You can pay via WeChat Pay for personal and small vendor transactions. This is often the most common way to pay in China!</p>
+                <a href="assets/wechat_personal.jpg" download="yuanlab-wechat-pay.jpg" class="qr-action-btn">
+                  <span aria-hidden="true">⬇</span> Save QR
+                </a>
+              </div>
+
+              <div class="qr-amount">💰 Suggested Test: ¥1 CNY (~$0.14 USD)</div>
+
+              <div class="instructions">
+                <h4>How to Test</h4>
+                <ol>
+                  <li>Open your <strong>WeChat</strong> app</li>
+                  <li>Tap <strong>"+"</strong> (top right) and select <strong>Scan</strong></li>
+                  <li>Scan this code (or tap <strong>Album</strong> on mobile)</li>
+                  <li>Enter <strong>¥1</strong> and confirm payment</li>
+                </ol>
+              </div>
+
+              <div class="accordion">
+                <details>
+                  <summary>✅ What success means</summary>
+                  <div class="details-body">
+                    <p class="success-msg">Congratulations!</p>
+                    <p>You can pay via <strong>WeChat Pay</strong> at small shops, restaurants, and street vendors — many local ordering menus run directly inside WeChat.</p>
                   </div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <button class="accordion-btn" onclick="toggleAccordion(this)">
-                  ❌ Possible reasons for failure
-                  <span class="chevron">▼</span>
-                </button>
-                <div class="accordion-content">
-                  <div class="accordion-inner">
-                    <p>WeChat Pay is stricter than Alipay for foreign cards.</p>
+                </details>
+                <details>
+                  <summary>❌ Possible reasons for failure</summary>
+                  <div class="details-body">
+                    <p>WeChat Pay is stricter than Alipay for foreign cards on personal QRs:</p>
                     <ul>
-                      <li><strong>Identity verification</strong> must be complete (Real-name authentication)</li>
-                      <li>International cards are often <strong>rejected for personal QR codes</strong></li>
-                      <li><strong>Linking a debit card</strong> is highly recommended</li>
+                      <li><strong>Passport verification</strong> must be approved under <em>Me → Services → Wallet → ID Info</em></li>
+                      <li>International cards are often <strong>restricted on personal QR codes</strong> (even when they work at merchant QRs)</li>
+                      <li>Keep <strong>Alipay Business</strong> ready as your primary foreign-card wallet</li>
                     </ul>
                   </div>
-                </div>
+                </details>
               </div>
             </div>
-          </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools Section: Foreign Card Fee Calculator + Pre-Trip Checklist -->
+    <section class="tools-section" id="tools">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2>Foreign Card Fee Calculator &amp; Readiness Checklist</h2>
+          <p>Avoid surprise fees and make sure nothing breaks when you step off the plane.</p>
         </div>
 
+        <div class="tools-grid">
+
+          <!-- Tool 1: ¥200 Fee Calculator -->
+          <div class="tool-card fade-in">
+            <div class="tool-card-head">
+              <span class="tool-badge">0% ≤ ¥200</span>
+              <h3>Foreign Card 3% Fee Calculator</h3>
+              <p>Alipay &amp; WeChat Pay waive fees on single payments up to <strong>¥200 CNY</strong>. Payments above ¥200 incur a <strong>3%</strong> international card fee.</p>
+            </div>
+
+            <div class="calc-presets" role="group" aria-label="Quick amount presets">
+              <button type="button" class="preset-btn" data-preset="1">¥1 Test</button>
+              <button type="button" class="preset-btn" data-preset="60">¥60 Meal</button>
+              <button type="button" class="preset-btn" data-preset="200">¥200 Limit</button>
+              <button type="button" class="preset-btn" data-preset="450">¥450 Hotel</button>
+            </div>
+
+            <div class="calc-inputs">
+              <div class="field-group">
+                <label for="calc-cny">Amount (CNY ¥)</label>
+                <input type="number" id="calc-cny" min="0.01" step="any" value="180" inputmode="decimal">
+              </div>
+              <div class="field-group">
+                <label for="calc-currency">Your Currency</label>
+                <select id="calc-currency">
+                  <option value="USD" selected>USD ($)</option>
+                  <option value="EUR">EUR (€)</option>
+                  <option value="GBP">GBP (£)</option>
+                  <option value="AUD">AUD (A$)</option>
+                  <option value="SGD">SGD (S$)</option>
+                  <option value="JPY">JPY (¥)</option>
+                  <option value="KRW">KRW (₩)</option>
+                  <option value="MYR">MYR (RM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calc-results" aria-live="polite">
+              <div class="calc-row">
+                <span>Purchase amount</span>
+                <strong id="calc-base">$24.83</strong>
+              </div>
+              <div class="calc-row">
+                <span>Platform foreign card fee</span>
+                <strong id="calc-fee" class="fee-free">¥0 (0% Fee-Free)</strong>
+              </div>
+              <div class="calc-row total">
+                <span>Estimated total</span>
+                <strong id="calc-total">$24.83</strong>
+              </div>
+            </div>
+
+            <p class="calc-tip" id="calc-tip">
+              Under ¥200 — no 3% Alipay/WeChat platform fee applies! (Your own bank's FX markup may still apply.)
+            </p>
+            <p class="calc-disclaimer">Indicative exchange rates for trip planning only; check your card issuer for exact FX rates.</p>
+          </div>
+
+          <!-- Tool 2: Pre-Trip Readiness Checklist -->
+          <div class="tool-card fade-in">
+            <div class="tool-card-head">
+              <div class="checklist-top">
+                <span class="tool-badge" id="checklist-count">0 / 6 Ready</span>
+                <button type="button" class="reset-link" id="reset-checklist">Reset</button>
+              </div>
+              <h3>Pre-Trip Payment Checklist</h3>
+              <p>Saved automatically in your browser. Complete these steps at home where you can receive bank SMS codes.</p>
+            </div>
+
+            <progress id="checklist-progress" class="checklist-progress" max="6" value="0">0%</progress>
+
+            <ul class="checklist-items" id="checklist-items">
+              <li>
+                <label class="check-label">
+                  <input type="checkbox" data-check="verify-id">
+                  <span>Complete <strong>passport verification</strong> in Alipay &amp; WeChat</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-label">
+                  <input type="checkbox" data-check="bind-cards">
+                  <span>Link a <strong>Visa/Mastercard</strong> + a backup card (different bank)</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-label">
+                  <input type="checkbox" data-check="bank-alerts">
+                  <span>Enable <strong>international payments</strong> &amp; app/SMS 3DS alerts</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-label">
+                  <input type="checkbox" data-check="test-business">
+                  <span>Pass the <strong>¥1 Alipay Business QR</strong> test above</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-label">
+                  <input type="checkbox" data-check="test-personal">
+                  <span>Test the <strong>Personal QR</strong> (Alipay or WeChat) to know your limits</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-label">
+                  <input type="checkbox" data-check="esim-maps">
+                  <span>Set up a <strong>China eSIM</strong> &amp; download offline maps in Amap</span>
+                </label>
+              </li>
+            </ul>
+
+            <div class="checklist-done-banner" id="checklist-done" hidden>
+              🎉 You're all set for cashless China! Have a smooth trip.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommended Apps Section -->
+    <section class="apps-section" id="apps">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2>Essential Apps for China Travel</h2>
+          <p>Replace blocked or inaccurate apps with China-native alternatives. Verified links to the China versions.</p>
+        </div>
+
+        <div class="apps-grid">
+
+          <div class="app-card fade-in">
+            <div class="app-card-icon" aria-hidden="true">🌍</div>
+            <h3>Translation</h3>
+            <p>Microsoft Translator works reliably in China without a VPN and supports downloadable offline Chinese language packs.</p>
+            <div class="app-links">
+              <a href="https://apps.apple.com/us/app/microsoft-translator/id1018949559" target="_blank" rel="noopener noreferrer" class="app-link">📱 iOS</a>
+              <a href="https://play.google.com/store/apps/details?id=com.microsoft.translator" target="_blank" rel="noopener noreferrer" class="app-link">🤖 Android</a>
+            </div>
+          </div>
+
+          <div class="app-card fade-in">
+            <div class="app-card-icon" aria-hidden="true">📶</div>
+            <h3>China eSIM</h3>
+            <p>Get a roaming China eSIM with built-in unrestricted internet so WhatsApp, Google, and Instagram work immediately on arrival.</p>
+            <div class="app-links">
+              <a href="https://yesim.app/" target="_blank" rel="noopener noreferrer" class="app-link">Yesim</a>
+              <a href="https://esim.holafly.com/" target="_blank" rel="noopener noreferrer" class="app-link">Holafly</a>
+              <a href="https://www.trip.com/sale/w/10229/esim.html" target="_blank" rel="noopener noreferrer" class="app-link">Trip.com</a>
+            </div>
+          </div>
+
+          <div class="app-card fade-in">
+            <div class="app-card-icon" aria-hidden="true">🗺️</div>
+            <h3>Maps — Amap (Gaode)</h3>
+            <p>Google Maps has severe GPS offset in China. Amap now offers a <strong>full English interface</strong> with live metro exits and walking routes.</p>
+            <div class="app-links">
+              <a href="https://apps.apple.com/us/app/amap-navigation-guide/id461703208" target="_blank" rel="noopener noreferrer" class="app-link">📱 iOS</a>
+              <a href="https://play.google.com/store/apps/details?id=com.autonavi.minimap" target="_blank" rel="noopener noreferrer" class="app-link">🤖 Android</a>
+            </div>
+          </div>
+
+          <div class="app-card fade-in">
+            <div class="app-card-icon" aria-hidden="true">🚗</div>
+            <h3>Rides — DiDi China</h3>
+            <p>China's ride-hailing leader. Available in English, supports international cards, and also runs as a built-in Mini Program inside Alipay.</p>
+            <div class="app-links">
+              <a href="https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054" target="_blank" rel="noopener noreferrer" class="app-link">📱 iOS</a>
+              <a href="https://play.google.com/store/apps/details?id=com.sdu.didi.psnger" target="_blank" rel="noopener noreferrer" class="app-link">🤖 Android</a>
+            </div>
+          </div>
+
+          <div class="app-card fade-in">
+            <div class="app-card-icon" aria-hidden="true">🏨</div>
+            <h3>Hotels &amp; Trains — Trip.com</h3>
+            <p>Book foreigner-friendly hotels, domestic flights, and high-speed trains in English with international cards and instant refunds.</p>
+            <div class="app-links">
+              <a href="https://www.trip.com/" target="_blank" rel="noopener noreferrer" class="app-link">🌐 Trip.com</a>
+            </div>
+          </div>
+
+          <div class="app-card fade-in">
+            <div class="app-card-icon" aria-hidden="true">🍽️</div>
+            <h3>Food — Dianping &amp; Rednote</h3>
+            <p>Dianping is China's Yelp for restaurant ratings and deals; Rednote (Xiaohongshu) is great for trending spots and real traveler guides.</p>
+            <div class="app-links">
+              <a href="https://apps.apple.com/cn/app/id351091731" target="_blank" rel="noopener noreferrer" class="app-link">📱 Dianping iOS</a>
+              <a href="https://play.google.com/store/apps/details?id=com.dianping.v1" target="_blank" rel="noopener noreferrer" class="app-link">🤖 Dianping Android</a>
+              <a href="https://apps.apple.com/cn/app/id741292507" target="_blank" rel="noopener noreferrer" class="app-link">📱 Rednote iOS</a>
+              <a href="https://play.google.com/store/apps/details?id=com.xingin.xhs" target="_blank" rel="noopener noreferrer" class="app-link">🤖 Rednote Android</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="miniprogram-callout fade-in">
+          <div class="callout-icon" aria-hidden="true">⚡</div>
+          <div>
+            <h4>Shortcut: Use Alipay Built-In Mini Programs</h4>
+            <p>Don't want to install 10 apps? Inside Alipay's home screen, you can directly open English-friendly Mini Programs for <strong>DiDi rides</strong>, <strong>City Metro &amp; Bus QR Transport Cards</strong> (tap <em>Transport</em>), <strong>Trip.com</strong>, and <strong>Meituan / Ele.me</strong> — all using your already-linked card.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="tips-section" id="tips">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2>Pro Tips for Cashless China</h2>
+        </div>
+
+        <div class="tips-card fade-in">
+          <h3>🌟 Practical advice before you land</h3>
+          <ul class="tips-list">
+            <li>
+              <span class="tip-icon" aria-hidden="true">💳</span>
+              <span>Set up <strong>both Alipay and WeChat Pay</strong> — some restaurants use WeChat-only QR menus while others prefer Alipay</span>
+            </li>
+            <li>
+              <span class="tip-icon" aria-hidden="true">🏷️</span>
+              <span>Remember the <strong>¥200 fee-free rule</strong> — single foreign-card payments ≤ ¥200 have 0% platform fee; above ¥200 incurs 3%</span>
+            </li>
+            <li>
+              <span class="tip-icon" aria-hidden="true">💵</span>
+              <span>Keep <strong>¥300–¥500 in small bills</strong> (¥5, ¥10, ¥20) as emergency backup if a rural vendor or network drops</span>
+            </li>
+            <li>
+              <span class="tip-icon" aria-hidden="true">📶</span>
+              <span>Activate your <strong>China eSIM before boarding</strong> — airport Wi-Fi often requires a Chinese SMS code to sign in</span>
+            </li>
+            <li>
+              <span class="tip-icon" aria-hidden="true">🔋</span>
+              <span>Carry a <strong>3C-certified power bank</strong> (Chinese domestic flights check for the CCC mark) — your phone is your wallet and map</span>
+            </li>
+            <li>
+              <span class="tip-icon" aria-hidden="true">🚇</span>
+              <span>Activate the local <strong>Metro Transport QR</strong> inside Alipay before rush hour — no paper tickets needed</span>
+            </li>
+            <li>
+              <span class="tip-icon" aria-hidden="true">🚄</span>
+              <span>Use <strong>12306.cn</strong> or Trip.com to book high-speed trains — your passport acts directly as your e-ticket at station gates</span>
+            </li>
+            <li>
+              <span class="tip-icon" aria-hidden="true">🌏</span>
+              <span>There's a Chinese proverb: <em>"A road will appear when you reach the mountain"</em> — locals are warm and happy to help</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community / Message Board Section -->
+    <section class="board-section" id="community">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2>Traveler Community</h2>
+          <p>Share your test results or travel tips to help fellow travelers prepare for China.</p>
+        </div>
+
+        <div class="board-card fade-in">
+          <form id="message-form" class="community-form">
+            <div class="form-row">
+              <input type="text" id="msg-name" placeholder="Your name (optional)" maxlength="30" autocomplete="name">
+              <select id="msg-country" aria-label="Your country or region">
+                <option value="🌍">🌍 Country / Region (optional)</option>
+                <option value="US">US — United States</option>
+                <option value="GB">GB — United Kingdom</option>
+                <option value="AU">AU — Australia</option>
+                <option value="CA">CA — Canada</option>
+                <option value="DE">DE — Germany</option>
+                <option value="FR">FR — France</option>
+                <option value="KR">KR — South Korea</option>
+                <option value="JP">JP — Japan</option>
+                <option value="SG">SG — Singapore</option>
+                <option value="MY">MY — Malaysia</option>
+                <option value="TH">TH — Thailand</option>
+                <option value="VN">VN — Vietnam</option>
+                <option value="BR">BR — Brazil</option>
+                <option value="TZ">TZ — Tanzania</option>
+                <option value="OTHER">🌍 Other</option>
+              </select>
+            </div>
+            <textarea id="msg-text" placeholder="Share your test result, ask a question, or leave a China payment tip..." rows="3" maxlength="500" required></textarea>
+            <div class="form-footer">
+              <span class="form-hint">Notes you post are saved locally in your browser.</span>
+              <button type="submit" class="submit-btn">Post Note</button>
+            </div>
+          </form>
+
+          <div class="messages-list" id="messages-list">
+            <!-- Messages rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen QR Zoom Modal (Native <dialog> with light-dismiss) -->
+  <dialog id="qr-modal" class="qr-modal" closedby="any" aria-labelledby="qr-modal-title">
+    <div class="qr-modal-inner">
+      <div class="qr-modal-head">
+        <div>
+          <h3 id="qr-modal-title">QR Code</h3>
+          <p id="qr-modal-subtitle"></p>
+        </div>
+        <button type="button" class="qr-modal-close" id="qr-modal-close" aria-label="Close QR dialog">✕</button>
+      </div>
+      <div class="qr-modal-frame">
+        <img id="qr-modal-img" src="" alt="Enlarged payment QR code" width="320" height="320">
+      </div>
+      <div class="qr-modal-actions">
+        <a id="qr-modal-download" href="#" download class="hero-cta primary">⬇ Save QR Image</a>
+        <button type="button" class="hero-cta secondary" id="qr-modal-done">Close</button>
       </div>
     </div>
-  </section>
-
-  <!-- Recommended Apps Section -->
-  <section class="apps-section" id="apps">
-    <div class="container">
-      <div class="section-header fade-in">
-        <h2>Essential Apps for China Travel</h2>
-        <p>Replace your usual apps with Chinese alternatives. First-hand information, more affordable services, English-friendly.</p>
-      </div>
-
-      <div class="apps-grid">
-
-        <div class="app-card fade-in">
-          <div class="app-card-icon">🌍</div>
-          <h3>Translation</h3>
-          <p>Microsoft Translator works great in China (not blocked like Google). Has offline mode for areas without signal.</p>
-          <div class="app-links">
-            <a href="https://apps.apple.com/us/app/microsoft-translator/id1018949559" target="_blank" class="app-link">📱 iOS</a>
-            <a href="https://play.google.com/store/apps/details?id=com.microsoft.translator" target="_blank" class="app-link">🤖 Android</a>
-          </div>
-        </div>
-
-        <div class="app-card fade-in">
-          <div class="app-card-icon">📶</div>
-          <h3>China eSIM</h3>
-          <p>Get a China eSIM with built-in VPN. Stay connected to WhatsApp, Google, and all your usual apps.</p>
-          <div class="app-links">
-            <a href="https://yesim.app/" target="_blank" class="app-link">Yesim</a>
-            <a href="https://esim.holafly.com/" target="_blank" class="app-link">Holafly</a>
-            <a href="https://www.trip.com/sale/w/10229/esim.html" target="_blank" class="app-link">Trip.com</a>
-          </div>
-        </div>
-
-        <div class="app-card fade-in">
-          <div class="app-card-icon">🗺️</div>
-          <h3>Maps — Amap</h3>
-          <p>Google Maps doesn't work well in China due to map offset issues. Amap (by Alibaba) has reliable data and decent English.</p>
-          <div class="app-links">
-            <a href="https://apps.apple.com/us/app/amap-navigation-guide/id461703208" target="_blank" class="app-link">📱 iOS</a>
-            <a href="https://play.google.com/store/apps/details?id=com.autonavi.minimap" target="_blank" class="app-link">🤖 Android</a>
-          </div>
-        </div>
-
-        <div class="app-card fade-in">
-          <div class="app-card-icon">🚗</div>
-          <h3>Rides — Didi</h3>
-          <p>China's Uber. Available in English, supports international credit cards, more affordable than taxis in most countries.</p>
-          <div class="app-links">
-            <a href="https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054" target="_blank" class="app-link">📱 iOS</a>
-            <a href="https://play.google.com/store/apps/details?id=com.sdu.didi.psnger" target="_blank" class="app-link">🤖 Android</a>
-          </div>
-        </div>
-
-        <div class="app-card fade-in">
-          <div class="app-card-icon">🏨</div>
-          <h3>Hotels — Trip.com</h3>
-          <p>Book hotels and flights in multiple languages. All listed hotels accept foreign guests (not all hotels in China do).</p>
-          <div class="app-links">
-            <a href="https://www.trip.com/" target="_blank" class="app-link">🌐 Trip.com</a>
-          </div>
-        </div>
-
-        <div class="app-card fade-in">
-          <div class="app-card-icon">🍽️</div>
-          <h3>Food — Dianping</h3>
-          <p>China's Yelp for restaurant reviews, venue recommendations, and local deals. Also check Rednote for trending spots.</p>
-          <div class="app-links">
-            <a href="https://apps.apple.com/cn/app/id351091731" target="_blank" class="app-link">📱 Dianping iOS</a>
-            <a href="https://play.google.com/store/apps/details?id=com.dianping.v1" target="_blank" class="app-link">🤖 Dianping Android</a>
-            <a href="https://apps.apple.com/cn/app/id741292507" target="_blank" class="app-link">📱 Rednote iOS</a>
-            <a href="https://play.google.com/store/apps/details?id=com.xingin.xhs" target="_blank" class="app-link">🤖 Rednote Android</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Tips Section -->
-  <section class="tips-section" id="tips">
-    <div class="container">
-      <div class="section-header fade-in">
-        <h2>Pro Tips for Cashless China</h2>
-      </div>
-
-      <div class="tips-card fade-in">
-        <h3>🌟 You don't need to be fully prepared</h3>
-        <ul class="tips-list">
-          <li>
-            <span class="tip-icon">💳</span>
-            <span>Set up <strong>both Alipay and WeChat Pay</strong> — some places only accept one or the other</span>
-          </li>
-          <li>
-            <span class="tip-icon">💵</span>
-            <span>Keep <strong>¥500 in small bills</strong> (¥5, ¥10, ¥20) as emergency cash backup</span>
-          </li>
-          <li>
-            <span class="tip-icon">💰</span>
-            <span>Link both a <strong>credit card and a debit card</strong> — individual QR codes often reject credit cards</span>
-          </li>
-          <li>
-            <span class="tip-icon">📶</span>
-            <span>Get a <strong>China eSIM with VPN</strong> — you'll need it for Google, WhatsApp, Instagram, etc.</span>
-          </li>
-          <li>
-            <span class="tip-icon">🔋</span>
-            <span>Carry a <strong>power bank</strong> — your phone is your wallet, map, and translator. Don't let it die!</span>
-          </li>
-          <li>
-            <span class="tip-icon">📱</span>
-            <span>Download <strong>offline maps</strong> in Amap for your destination cities before you fly</span>
-          </li>
-          <li>
-            <span class="tip-icon">🚄</span>
-            <span>Use <strong>12306.cn</strong> (official railway site) to book train tickets — supports English</span>
-          </li>
-          <li>
-            <span class="tip-icon">🌏</span>
-            <span>There's a Chinese proverb: <em>"A road will appear when you reach the mountain"</em> — solutions present themselves when you face challenges</span>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- Community / Message Board Section -->
-  <section class="board-section" id="community">
-    <div class="container">
-      <div class="section-header fade-in">
-        <h2>Traveler Community</h2>
-        <p>Share your experience and help fellow travelers prepare for China.</p>
-      </div>
-
-      <div class="board-card fade-in">
-        <form id="message-form" class="community-form">
-          <div class="form-row">
-            <input type="text" id="msg-name" placeholder="Your name (optional)" maxlength="30">
-            <input type="text" id="msg-country" placeholder="Country flag (e.g. 🇺🇸)" maxlength="4">
-          </div>
-          <textarea id="msg-text" placeholder="Share your experience, ask a question, or leave a tip..." rows="3" maxlength="500" required></textarea>
-          <button type="submit" class="submit-btn">Post</button>
-        </form>
-
-        <div class="messages-list" id="messages-list">
-          <!-- Messages rendered by JS -->
-        </div>
-      </div>
-    </div>
-  </section>
+  </dialog>
 
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-content">
         <div class="footer-text">
-          © 2026 YuanLab — Global solutions for your China payment challenges
+          © <span id="footer-year">2026</span> YuanLab — Global solutions for your China payment challenges
         </div>
       </div>
       <div class="donation-note">
